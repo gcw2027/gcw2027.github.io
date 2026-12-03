@@ -584,11 +584,13 @@ window.CONFERENCE_ZH = {
         {
           "name": "袁臻毅",
           "affiliation": "大会联合主席 · 程序委员会主席",
+          "title": "香港科技大学（广州）助理教授",
           "photo": "assets/organizers/zhenyi-yuan.webp"
         },
         {
           "name": "钟秉灼",
           "affiliation": "大会联合主席 · 财务主席",
+          "title": "香港科技大学（广州）助理教授",
           "photo": "assets/organizers/bingzhuo-zhong.webp"
         }
       ]
@@ -599,21 +601,25 @@ window.CONFERENCE_ZH = {
         {
           "name": "季一丁",
           "affiliation": "会务主席",
+          "title": "香港科技大学（广州）助理教授",
           "photo": "assets/organizers/ji-yiding.webp"
         },
         {
           "name": "鱼欢",
           "affiliation": "注册与海报主席",
+          "title": "香港科技大学（广州）助理教授",
           "photo": "assets/organizers/huan-yu.webp"
         },
         {
           "name": "Apostolos Rikos",
           "affiliation": "志愿者与奖项主席",
+          "title": "香港科技大学（广州）助理教授",
           "photo": "assets/organizers/rikos.webp"
         },
         {
           "name": "孟毅明",
           "affiliation": "宣传主席",
+          "title": "香港科技大学（广州）助理教授",
           "photo": "assets/organizers/yiming-meng.webp"
         }
       ]

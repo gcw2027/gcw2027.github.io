@@ -92,7 +92,7 @@ window.CONFERENCE = {
     "The 3rd Green Control Workshop (GCW 2027) is planned for April 10–11, 2027 at The Hong Kong University of Science and Technology (Guangzhou).",
     "The Green Control Workshop aims to bring together researchers and experts from around the world in control, optimization, machine learning, and related fields, to foster interdisciplinary academic exchange and collaboration and advance green, intelligent, and sustainable technologies.",
     "Building on the academic mission of the previous two workshops, GCW 2027 will explore foundational theory, emerging methods, and practical applications in control, optimization, and learning, with a focus on the interplay between artificial intelligence and control, as well as recent advances in robotics and embodied AI, low-altitude autonomous systems, energy and transportation systems, foundation models, and agentic AI.",
-    "The workshop plans to invite six plenary speakers and 24 early-career researchers. Through plenary talks, topical presentations, panel discussions, and student poster sessions, it will provide a forum for researchers from different fields and at different career stages to share recent findings, discuss emerging scientific and engineering challenges, and develop academic collaborations.",
+    "The workshop plans to invite 6 plenary speakers and 24 early-career researchers. Through plenary talks, topical presentations, panel discussions, and student poster sessions, it will provide a forum for researchers from different fields and at different career stages to share recent findings, discuss emerging scientific and engineering challenges, and develop academic collaborations.",
     "Early-career researchers and students are particularly encouraged to participate in academic exchange. Students are welcome to present their research through long abstracts and posters, including ongoing work and innovative preliminary results."
   ],
   "topicsIntro": "Research topics include, but are not limited to:",
@@ -632,11 +632,13 @@ window.CONFERENCE = {
         {
           "name": "Zhenyi Yuan",
           "affiliation": "General Co-Chair · Program Chair",
+          "title": "Assistant Professor, HKUST (Guangzhou)",
           "photo": "assets/organizers/zhenyi-yuan.webp"
         },
         {
           "name": "Bingzhuo Zhong",
           "affiliation": "General Co-Chair · Finance Chair",
+          "title": "Assistant Professor, HKUST (Guangzhou)",
           "photo": "assets/organizers/bingzhuo-zhong.webp"
         }
       ]
@@ -647,21 +649,25 @@ window.CONFERENCE = {
         {
           "name": "Ji Yiding",
           "affiliation": "Local Arrangement Chair",
+          "title": "Assistant Professor, HKUST (Guangzhou)",
           "photo": "assets/organizers/ji-yiding.webp"
         },
         {
           "name": "Huan Yu",
           "affiliation": "Registration & Poster Chair",
+          "title": "Assistant Professor, HKUST (Guangzhou)",
           "photo": "assets/organizers/huan-yu.webp"
         },
         {
           "name": "Apostolos Rikos",
           "affiliation": "Volunteer & Awards Chair",
+          "title": "Assistant Professor, HKUST (Guangzhou)",
           "photo": "assets/organizers/rikos.webp"
         },
         {
           "name": "Yiming Meng",
           "affiliation": "Publicity Chair",
+          "title": "Assistant Professor, HKUST (Guangzhou)",
           "photo": "assets/organizers/yiming-meng.webp"
         }
       ]
