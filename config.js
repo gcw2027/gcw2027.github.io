@@ -63,7 +63,7 @@ window.CONFERENCE = {
   ],
   "organizers": [],
   "sponsors": [
-    {"name": "IEEE Control Systems Society Shenzhen Chapter"},
+    {"name": "IEEE Control Systems Society Shenzhen Chapter", "logo": "assets/logos/ieee-css-shenzhen-chapter.png"},
     {"name": "IEEE Control Systems Society Guangzhou Chapter"}
   ],
   "title": "The 3rd Green Control Workshop",
@@ -760,7 +760,7 @@ window.CONFERENCE = {
       ]
     }
   ],
-  "footerLogo": "assets/logos/hkustgz-horizontal-white.png",
+  "footerLogo": "assets/logos/hkustgz-horizontal-white-2x.png",
   "footerLogoUrl": "https://www.hkust-gz.edu.cn/",
   "footerRoles": [
   "General Co-Chair, Program Chair: Zhenyi Yuan",

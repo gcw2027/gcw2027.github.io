@@ -10,7 +10,7 @@ window.CONFERENCE_ZH = {
   "footer": "GCW 2027 组委会",
   "timezone": "北京时间（UTC+8）",
   "sponsors": [
-    {"name": "IEEE CSS 深圳分会"},
+    {"name": "IEEE CSS 深圳分会", "logo": "assets/logos/ieee-css-shenzhen-chapter.png"},
     {"name": "IEEE CSS 广州分会"}
   ],
   "labels": {
@@ -712,7 +712,7 @@ window.CONFERENCE_ZH = {
       ]
     }
   ],
-  "footerLogo": "assets/logos/hkustgz-horizontal-white.png",
+  "footerLogo": "assets/logos/hkustgz-horizontal-white-2x.png",
   "footerLogoUrl": "https://www.hkust-gz.edu.cn/",
   "footerRoles": [
   "大会联合主席、程序委员会主席：袁臻毅",

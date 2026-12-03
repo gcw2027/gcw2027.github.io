@@ -57,7 +57,7 @@ footer{position:relative;z-index:2;padding:28px 0 30px}
 .footer-roles{display:grid;gap:3px;margin:8px 0 12px}
 .footer-role{margin:0;opacity:.98}
 .footer-mark{display:flex;align-items:flex-start;justify-content:flex-end;align-self:start;margin-top:33.5px}
-.footer-logo{width:275px;max-width:100%;height:auto;display:block}
+.footer-logo{width:272px;max-width:100%;height:auto;display:block}
 @media(max-width:720px){.footer-grid{grid-template-columns:1fr;gap:16px}.footer-mark{justify-content:flex-start;margin-top:0}.footer-logo{width:240px}}
 @media print{main::before,main::after{display:none}}
 
@@ -170,8 +170,10 @@ footer{position:relative;z-index:2;padding:28px 0 30px}
 }
 html[lang="zh-CN"] .content .section p { text-justify: inter-ideograph; }
 
-/* Technical sponsors: text-only entries, one per line. */
-#sponsors .logos{display:grid;gap:8px;justify-items:start}
+/* Technical sponsors: supplied chapter marks, with text for pending logos. */
+#sponsors .logos{display:grid;gap:18px;justify-items:start}
+#sponsors .logos > div{max-width:100%;min-width:0}
+#sponsors .logos img{display:block;width:250px;max-width:100%;height:auto;max-height:none}
 
 /* Organization: consistent circular portraits and room for full affiliations. */
 .page-organization .wrap { max-width:1400px; }
