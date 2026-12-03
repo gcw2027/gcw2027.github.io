@@ -647,7 +647,7 @@ window.CONFERENCE = {
       "title": "Organization Roles",
       "members": [
         {
-          "name": "Ji Yiding",
+          "name": "Yiding Ji",
           "affiliation": "Local Arrangement Chair",
           "title": "Assistant Professor, HKUST (Guangzhou)",
           "photo": "assets/organizers/ji-yiding.webp"
