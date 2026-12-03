@@ -89,7 +89,7 @@ window.CONFERENCE = {
     "venue": "Travel & Venue"
   },
   "about": [
-    "The 3rd Green Control Workshop (GCW 2027) is planned for April 10–11, 2027 at The Hong Kong University of Science and Technology (Guangzhou).",
+    "The 3rd Green Control Workshop (GCW 2027) is planned for April 10–11, 2027 at The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China.",
     "The Green Control Workshop aims to bring together researchers and experts from around the world in control, optimization, machine learning, and related fields, to foster interdisciplinary academic exchange and collaboration and advance green, intelligent, and sustainable technologies.",
     "Building on the academic mission of the previous two workshops, GCW 2027 will explore foundational theory, emerging methods, and practical applications in control, optimization, and learning, with a focus on the interplay between artificial intelligence and control, as well as recent advances in robotics and embodied AI, low-altitude autonomous systems, energy and transportation systems, foundation models, and agentic AI.",
     "The workshop plans to invite 6 plenary speakers and 24 early-career researchers. Through plenary talks, topical presentations, panel discussions, and student poster sessions, it will provide a forum for researchers from different fields and at different career stages to share recent findings, discuss emerging scientific and engineering challenges, and develop academic collaborations.",

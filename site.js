@@ -24,7 +24,12 @@ function empty(){return p(tr('TBD — To be announced.','待公布。'),'muted')
 function items(list,fn){return arr(list).length?arr(list).map(fn):empty()}
 function table(headers,rows){return el('div',{class:'tablewrap'},el('table',{class:'schedule'},el('thead',{},el('tr',{},headers.map(h=>el('th',{scope:'col'},h)))),el('tbody',{},rows.map(r=>el('tr',{},r.map(v=>el('td',{},v)))))))}
 function details(title,content,initiallyOpen=false){return content?el('details',initiallyOpen?{open:'open'}:{},el('summary',{},title),content):null}
-function people(list){return arr(list).length?el('div',{class:'people'},list.map(x=>el('article',{class:'person'},x.photo?el('img',{class:'portrait',src:x.photo,alt:x.name,loading:'lazy'}):el('div',{class:'avatar','aria-hidden':'true'},(x.name||'?').split(/\s+/).slice(0,2).map(v=>v[0]).join('')),p(x.role,'role'),el('h3',{},link(x.website,x.name)||x.name),p(x.affiliation,'muted'),p(x.title,'talk'),details(tr('Biography','个人简介'),x.bio?txt(x.bio):null,x.bioOpen===true),details(tr('Abstract','报告摘要'),x.abstract?txt(x.abstract):null),links(x.links)))):empty()}
+function portrait(x){
+ if(!x.photo)return el('div',{class:'avatar','aria-hidden':'true'},(x.name||'?').split(/\s+/).slice(0,2).map(v=>v[0]).join(''));
+ const image=el('img',{class:'portrait',src:x.photo,alt:x.name,loading:'lazy'});
+ return page==='organization'?el('div',{class:'portrait-frame','data-photo':x.photo},image):image;
+}
+function people(list){return arr(list).length?el('div',{class:'people'},list.map(x=>el('article',{class:'person'},portrait(x),p(x.role,'role'),el('h3',{},link(x.website,x.name)||x.name),p(x.affiliation,'muted'),p(x.title,'talk'),details(tr('Biography','个人简介'),x.bio?txt(x.bio):null,x.bioOpen===true),details(tr('Abstract','报告摘要'),x.abstract?txt(x.abstract):null),links(x.links)))):empty()}
 function blocks(list){return items(list,x=>el('article',{class:'info-block'},el('h3',{},x.title),txt(x.text||x.description),bullets(x.items),links(x.links)))}
 function call(x){return [txt(x?.description),p(x?.topicsIntro),bullets(x?.topics),links(x?.links)]}
 function sessions(list){return items(list,x=>el('article',{class:'info-block'},el('h3',{},x.title),p([x.time,x.location,x.chair].filter(Boolean).join(' · '),'muted'),items(x.papers,y=>el('div',{class:'paper'},el('strong',{},[y.id,y.title].filter(Boolean).join(' · ')),p(y.authors),details(tr('Abstract','报告摘要'),y.abstract?txt(y.abstract):null),links(y.links))))) }
@@ -56,7 +61,7 @@ document.title=(page==='home'?'':pageNames[page]+' | ')+c.title;for(const k of [
 $('brand').replaceChildren(c.logo?el('img',{src:c.logo,alt:'Host logo'}):'',c.shortTitle||c.title);
 $('brand').setAttribute('href','index.html'+(zh?'?lang=zh':''));
 $('nav').append(link('index.html',pageNames.home));
-for(const [key,ids] of Object.entries(groups)){const active=ids.filter(enabled);if(!active.length)continue;if(c.layout==='single'){for(const id of active)$('nav').append(link(href(id),label(id)));}else if(key!=='home'){$('nav').append(el('div',{class:'navgroup'},link(key+'.html',pageNames[key]),active.length>1?el('div',{class:'submenu'},active.map(id=>link(href(id),label(id)))):null));}}
+for(const [key,ids] of Object.entries(groups)){const active=ids.filter(enabled);if(!active.length)continue;if(c.layout==='single'){for(const id of active)$('nav').append(link(href(id),label(id)));}else if(key!=='home'){$('nav').append(link(key+'.html',pageNames[key]));}}
 const switchUrl=(page==='home'?'index.html':page+'.html')+(zh?'':'?lang=zh')+location.hash;
 $('nav').append(el('a',{href:switchUrl,lang:zh?'en':'zh-CN',class:'lang-switch'},zh?'EN':'中文'));
 $('menu').textContent=tr('Menu ☰','菜单 ☰');
