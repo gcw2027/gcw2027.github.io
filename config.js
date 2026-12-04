@@ -64,7 +64,7 @@ window.CONFERENCE = {
   "organizers": [],
   "sponsors": [
     {"name": "IEEE Control Systems Society Shenzhen Chapter", "logo": "assets/logos/ieee-css-shenzhen-chapter.png"},
-    {"name": "IEEE Control Systems Society Guangzhou Chapter"}
+    {"name": "IEEE Control Systems Society Guangzhou Chapter", "logo": "assets/logos/ieee-css-guangzhou-chapter.png"}
   ],
   "title": "The 3rd Green Control Workshop",
   "subtitle": "",

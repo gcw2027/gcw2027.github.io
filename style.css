@@ -170,10 +170,12 @@ footer{position:relative;z-index:2;padding:28px 0 30px}
 }
 html[lang="zh-CN"] .content .section p { text-justify: inter-ideograph; }
 
-/* Technical sponsors: supplied chapter marks, with text for pending logos. */
-#sponsors .logos{display:grid;gap:18px;justify-items:start}
-#sponsors .logos > div{max-width:100%;min-width:0}
+/* Technical sponsors: balance the horizontal and circular chapter marks. */
+#sponsors .logos{display:grid;grid-template-columns:repeat(2,minmax(0,280px));gap:24px;align-items:center}
+#sponsors .logos > div{display:flex;align-items:center;justify-content:center;min-height:112px;max-width:100%;min-width:0}
 #sponsors .logos img{display:block;width:250px;max-width:100%;height:auto;max-height:none}
+#sponsors .logos img[src$="/ieee-css-guangzhou-chapter.png"]{width:112px;clip-path:circle(45.3% at 50% 50.7%)}
+@media(max-width:640px){#sponsors .logos{grid-template-columns:minmax(0,280px);gap:16px}}
 
 /* Organization: consistent circular portraits and room for full affiliations. */
 .page-organization .wrap { max-width:1400px; }

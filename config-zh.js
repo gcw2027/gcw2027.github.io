@@ -11,7 +11,7 @@ window.CONFERENCE_ZH = {
   "timezone": "北京时间（UTC+8）",
   "sponsors": [
     {"name": "IEEE CSS 深圳分会", "logo": "assets/logos/ieee-css-shenzhen-chapter.png"},
-    {"name": "IEEE CSS 广州分会"}
+    {"name": "IEEE CSS 广州分会", "logo": "assets/logos/ieee-css-guangzhou-chapter.png"}
   ],
   "labels": {
     "sponsors": "技术赞助单位",
